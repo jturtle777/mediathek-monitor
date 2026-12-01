@@ -12118,5 +12118,45 @@
     "title": "Das Glück der Anderen – Toni, männlich, Hebamme",
     "channel": "ARD",
     "first_seen": "2026-11-30"
+  },
+  "https://www.zdf.de/video/filme/als-waere-es-leicht-movie-100/als-waere-es-leicht-102": {
+    "title": "Als wäre es leicht",
+    "channel": "ZDF",
+    "first_seen": "2026-12-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM5MDIzMV9nYW56ZVNlbmR1bmc": {
+    "title": "Der Krieger und die Kaiserin",
+    "channel": "NDR",
+    "first_seen": "2026-12-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy9lOWM1ZDgxNi01OTVmLTQ4NDYtOGQyNy02NGRhMzhiMzBiMzQ": {
+    "title": "Big Band Time",
+    "channel": "MDR",
+    "first_seen": "2026-12-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL21kci5kZS9zZW5kdW5nLzI4MjA0MC81NDMwMDgtNTIyNjU2": {
+    "title": "Heimkehr in den Tod",
+    "channel": "MDR",
+    "first_seen": "2026-12-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMTViM2JkNTItNTU0My00Y2RiLTkzYWMtODc0OTA1YjRlMjdk": {
+    "title": "Control",
+    "channel": "ONE",
+    "first_seen": "2026-12-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3N3ci5kZS9hZXgvbzIzNjg1Mjc": {
+    "title": "Landesschau Baden-Württemberg vom 30.11.2026",
+    "channel": "SWR",
+    "first_seen": "2026-12-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3JiYl83OGM1MmMzNy1lZDczLTQwNDItYThmMy1lMjI0YWE1OGMyMjZfcHVibGljYXRpb24": {
+    "title": "DER TAG in Berlin & Brandenburg vom 30.11.2026",
+    "channel": "RBB",
+    "first_seen": "2026-12-01"
+  },
+  "https://www.ardmediathek.de/video/ODBhMDRkZGMtMDU1MS00N2Y3LWJkMjAtYTllYjVmMWY4NmM5": {
+    "title": "Hessen feiert Geburtstag – 80 Jahre Verfassung",
+    "channel": "HR",
+    "first_seen": "2026-12-01"
   }
 }
