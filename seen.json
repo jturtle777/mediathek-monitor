@@ -12303,5 +12303,50 @@
     "title": "Camouflage",
     "channel": "ZDF",
     "first_seen": "2026-12-02"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wMi0yMl8wMi0zNS1NRVo": {
+    "title": "Wie ein Stern am Himmel",
+    "channel": "ARD",
+    "first_seen": "2026-12-03"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2tyaW1pLWF1cy1wYXNzYXUtLzIwMjItMDQtMDdfMjAtMTUtTUVTWg": {
+    "title": "Der Fluss ist sein Grab. Ein Krimi aus Passau",
+    "channel": "ARD",
+    "first_seen": "2026-12-03"
+  },
+  "https://www.ardmediathek.de/video/ZDhkNDMzOWEtMzhjZS00ZjFiLWEyYjMtZjNjYTk4MzgwOTY4": {
+    "title": "Verurteilt! Echte Kriminalfälle im Gespräch",
+    "channel": "HR",
+    "first_seen": "2026-12-03"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL21kci5kZS9zZW5kdW5nLzI4MjA0MC80ODk1NTItNDY5NTUz": {
+    "title": "Dünnes Eis",
+    "channel": "MDR",
+    "first_seen": "2026-12-03"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3N3ci5kZS9hZXgvbzIzNjkxMDc": {
+    "title": "Landesschau Baden-Württemberg vom 2.12.2026",
+    "channel": "SWR",
+    "first_seen": "2026-12-03"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3JiYl8zYzIzMTJiNS05YWI1LTRjNTUtODVjZi05ZDQ1YTczMjk0ZDRfcHVibGljYXRpb24": {
+    "title": "DER TAG in Berlin & Brandenburg vom 02.12.2026",
+    "channel": "RBB",
+    "first_seen": "2026-12-03"
+  },
+  "https://www.zdf.de/video/magazine/volle-kanne-104/volle-kanne-mit-rene-casselly-fabian-hambuechen-vom-2-dezember-2026-100": {
+    "title": "Volle Kanne vom 2. Dezember 2026 (S2026/E230)",
+    "channel": "ZDF",
+    "first_seen": "2026-12-03"
+  },
+  "https://www.zdf.de/filme/der-zinker-movie-100": {
+    "title": "Der Zinker",
+    "channel": "ZDFneo",
+    "first_seen": "2026-12-03"
+  },
+  "https://www.zdf.de/filme/der-gruene-bogenschuetze-movie-100": {
+    "title": "Der grüne Bogenschütze",
+    "channel": "ZDFneo",
+    "first_seen": "2026-12-03"
   }
 }
