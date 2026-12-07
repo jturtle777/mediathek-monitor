@@ -12788,5 +12788,35 @@
     "title": "Die Poetin",
     "channel": "ONE",
     "first_seen": "2026-12-07"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wNy0yN18wMi0zNS1NRVNa": {
+    "title": "Eva Zacharias",
+    "channel": "ARD",
+    "first_seen": "2026-12-07"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3N3ci5kZS9hZXgvbzE5NjM2OTM": {
+    "title": "Eine schöne Bescherung",
+    "channel": "SWR",
+    "first_seen": "2026-12-07"
+  },
+  "https://www.zdf.de/filme/mein-gebrauchter-mann-movie-100": {
+    "title": "Mein gebrauchter Mann",
+    "channel": "ZDF",
+    "first_seen": "2026-12-07"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2Y3OTU0NjI1LTVlYmMtNGM2Mi1iYTgzLWRmNmFlZDdkZjgzYV9nYW56ZVNlbmR1bmc": {
+    "title": "Tödliche Erinnerung | Brokenwood – Mord in Neuseeland",
+    "channel": "ARD",
+    "first_seen": "2026-12-07"
+  },
+  "https://www.zdf.de/filme/zwei-an-weihnachten-movie-100": {
+    "title": "Zwei an Weihnachten",
+    "channel": "ZDF",
+    "first_seen": "2026-12-07"
+  },
+  "https://www.ardmediathek.de/video/ODBhMDRkZGMtMDU1MS00N2Y3LWJkMjAtYTllYjVmMWY4NmM5L2dlYmFlcmRlbnNwcmFjaGU": {
+    "title": "Hessen feiert Geburtstag – 80 Jahre Verfassung (Gebärdensprache)",
+    "channel": "HR",
+    "first_seen": "2026-12-07"
   }
 }
