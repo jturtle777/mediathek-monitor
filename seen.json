@@ -13813,5 +13813,35 @@
     "title": "Volle Kanne vom 17. Dezember 2026 (S2026/E241)",
     "channel": "ZDF",
     "first_seen": "2026-12-18"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy82Mjg1NzI3OS01ZTM1LTQ0ZjYtOTQ0ZC1iMjQ3ZTczZDM1ZjY": {
+    "title": "Die Fahrten des Odysseus",
+    "channel": "MDR",
+    "first_seen": "2026-12-18"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy8zNTk1Zjg5NS0xMmY0LTQ1YTMtOWQ2NC0xMDlhYzQwMzMyY2Q": {
+    "title": "Johann Sebastian Bach · Orgelwerke · Johannes Lang · MDR",
+    "channel": "MDR",
+    "first_seen": "2026-12-18"
+  },
+  "https://www.zdf.de/video/talk/markus-lanz-114/markus-lanz-vom-17-dezember-2026-100": {
+    "title": "Markus Lanz vom 17. Dezember 2026 (S2026/E141)",
+    "channel": "ZDF",
+    "first_seen": "2026-12-18"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzY2MjNmNGIwLTEzMjctNDE4ZC1iYmE3LTJkMGJkZWI2MDRmNV9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg": {
+    "title": "Und immer gewinnt die Nacht",
+    "channel": "ARD",
+    "first_seen": "2026-12-18"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZTBlMjY0NTUtNGVkZS00MmZjLTkxZDMtY2UwOGUzMWJkZWRlL2dlYmFlcmRlbnNwcmFjaGU": {
+    "title": "maischberger am 09.12.2026 (Gebärdensprache)",
+    "channel": "WDR",
+    "first_seen": "2026-12-18"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtNDdiZmZkZjEtNDMwNS00NWZlLWFmYTYtNzBhODRjZDU0ZmE4L2dlYmFlcmRlbnNwcmFjaGU": {
+    "title": "Showdown in Magdeburg: Regiert jetzt die AfD? (Gebärdensprache)",
+    "channel": "WDR",
+    "first_seen": "2026-12-18"
   }
 }
