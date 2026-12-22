@@ -14223,5 +14223,40 @@
     "title": "DER TAG in Berlin & Brandenburg vom 21.12.2026",
     "channel": "RBB",
     "first_seen": "2026-12-22"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0xMi0yM18xNC0wMy1NRVo": {
+    "title": "Alle unter eine Tanne",
+    "channel": "ARD",
+    "first_seen": "2026-12-22"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0xMS0wOV8xMS0xMC1NRVo": {
+    "title": "Alles Samba",
+    "channel": "ARD",
+    "first_seen": "2026-12-22"
+  },
+  "https://www.zdf.de/video/filme/ghostbusters---frozen-empire-movie-100/ghostbusters-frozen-empire-100": {
+    "title": "Ghostbusters - Frozen Empire",
+    "channel": "ZDF",
+    "first_seen": "2026-12-22"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNldPMDEyMjY0QTA": {
+    "title": "Zauberhafte Weihnacht im Land der \"Stillen Nacht\"",
+    "channel": "BR",
+    "first_seen": "2026-12-22"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC8wN2I5ZTdjZS0xZjU2LTQyMzktYTNiMC1kNDc0NThiZDA3NGZfb25saW5lYnJvYWRjYXN0": {
+    "title": "1. Lauf Nachtslalom Männer Alta Badia · Re-Live",
+    "channel": "BR",
+    "first_seen": "2026-12-22"
+  },
+  "https://www.zdf.de/filme/ambulance-movie-100": {
+    "title": "Ambulance (Englisch)",
+    "channel": "ZDF",
+    "first_seen": "2026-12-22"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMDdlNDgyN2UtMGMwMy00Zjk3LTk1ZDYtZjI1MDgzZTE2ODAyL2dlYmFlcmRlbnNwcmFjaGU": {
+    "title": "AfD an der Macht, Merz unter Druck: Wie stabil ist Schwarz-Rot? (Gebärdensprache)",
+    "channel": "WDR",
+    "first_seen": "2026-12-22"
   }
 }
