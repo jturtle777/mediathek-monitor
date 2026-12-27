@@ -14873,5 +14873,50 @@
     "title": "Mein Schatz ist aus Tirol",
     "channel": "SWR",
     "first_seen": "2026-12-27"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0xMi0zMF8xNS0zMC1NRVo": {
+    "title": "Trennung auf Italienisch",
+    "channel": "ARD",
+    "first_seen": "2026-12-27"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wMS0wNl8xNS0zNS1NRVo": {
+    "title": "Hochzeitskönig",
+    "channel": "ARD",
+    "first_seen": "2026-12-27"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2JhMjJkNzRkLWU5MDctNGQ5NS04MjBkLTkxMmIzMTBhMjQ3OF9nYW56ZVNlbmR1bmc": {
+    "title": "Der Rekordbeobachter",
+    "channel": "ARD",
+    "first_seen": "2026-12-27"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3N3ci5kZS9hZXgvbzIzNzM1MjY": {
+    "title": "Bruchsaler Schlosskonzert: Violine virtuos",
+    "channel": "SWR",
+    "first_seen": "2026-12-27"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL21kci5kZS9zZW5kdW5nLzI4MjA0MC81MTU1MTEtNDk1NTY3": {
+    "title": "Die Kollision (4)",
+    "channel": "MDR",
+    "first_seen": "2026-12-27"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3N3ci5kZS9hZXgvbzIzNzM1MjQ": {
+    "title": "Bergmannsklavier - Bandoneón",
+    "channel": "SWR",
+    "first_seen": "2026-12-27"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy84NmQyYjIwNS1mMGZhLTQ1ZTgtOTlhZi00ODE0NWNiOWYyMmM": {
+    "title": "Meschkas Enkel",
+    "channel": "MDR",
+    "first_seen": "2026-12-27"
+  },
+  "https://www.zdf.de/filme/the-shallows---gefahr-aus-der-tiefe-movie-100": {
+    "title": "The Shallows - Gefahr aus der Tiefe",
+    "channel": "ZDF",
+    "first_seen": "2026-12-27"
+  },
+  "https://www.zdf.de/video/serien/ein-starkes-team-108/ein-starkes-team---der-koenig-vom-prenzlauer-berg-100": {
+    "title": "Der König vom Prenzlauer Berg - Der Samstagskrimi (S11/E10)",
+    "channel": "ZDF",
+    "first_seen": "2026-12-27"
   }
 }
