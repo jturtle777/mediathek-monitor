@@ -15178,5 +15178,75 @@
     "title": "Ostwind (2) - Rückkehr nach Kaltenbach",
     "channel": "HR",
     "first_seen": "2026-12-30"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wOC0yNV8xNC0wMy1NRVNa": {
+    "title": "Sterne über dem Eis",
+    "channel": "ARD",
+    "first_seen": "2026-12-30"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0yMV8xNC0wMC1NRVNa": {
+    "title": "Hausbau mit Hindernissen",
+    "channel": "ARD",
+    "first_seen": "2026-12-30"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy9hMWM4NGY0Ni0yMjc2LTQyMjAtYWVjMS00YWQxZmU1NWYzYzk": {
+    "title": "Der Weg in die Freiheit (3)",
+    "channel": "MDR",
+    "first_seen": "2026-12-30"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0xMS0zMF8xNS0zMC1NRVo": {
+    "title": "Eine Hochzeit platzt selten allein",
+    "channel": "ARD",
+    "first_seen": "2026-12-30"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzhhZDFhODdjLWI3NTEtNDk4OC1hMGM0LTkwN2JmNzIyNjNiZV9nYW56ZVNlbmR1bmc": {
+    "title": "Der Seerosenteich (2)",
+    "channel": "ARD",
+    "first_seen": "2026-12-30"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2Y2MzE2N2EzLTUzMTctNDllMy05MmE3LWYwZGMxODk4ODgwNF9nYW56ZVNlbmR1bmc": {
+    "title": "Der Seerosenteich (1)",
+    "channel": "ARD",
+    "first_seen": "2026-12-30"
+  },
+  "https://www.zdf.de/video/magazine/volle-kanne-104/volle-kanne-vom-30-dezember-2026-mit-katja-weitzenboeck-100": {
+    "title": "Volle Kanne vom 30. Dezember 2026 (S2026/E248)",
+    "channel": "ZDF",
+    "first_seen": "2026-12-30"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3N3ci5kZS9hZXgvbzExODYzMTQ": {
+    "title": "An guada Rutsch",
+    "channel": "SWR",
+    "first_seen": "2026-12-30"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2Q2ZDgxOWNhLTcyM2QtNGNlMy1iNmQwLTE1NzJkNjNlNTYwYV9nYW56ZVNlbmR1bmc": {
+    "title": "Der Pate",
+    "channel": "ARD",
+    "first_seen": "2026-12-30"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLTM3ZTAwNzkwLThhMzAtNGY0MC1hNDdlLWJjYzlkOGMzMzY2NQ": {
+    "title": "Das zweite Gesicht (2006) (klare Sprache)",
+    "channel": "WDR",
+    "first_seen": "2026-12-30"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLTNmZjI2MTI0LTA3YjgtNDYzNS05ODExLTAzZjg4OGZiMDc2Yw": {
+    "title": "Tod und Spiele (2018) (klare Sprache)",
+    "channel": "WDR",
+    "first_seen": "2026-12-30"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL21kci5kZS9zZW5kdW5nLzI4MjA0MC81NDI5NjItNTIyNjA3L2F1ZGlvZGVza3JpcHRpb24": {
+    "title": "Weihnachten ist überall",
+    "channel": "MDR",
+    "first_seen": "2026-12-30"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLWUyYTUwMDAzLTRiMzgtNDZmMC1hZjI0LWQ1MTA1MzYzNDc4My9hdWRpb2Rlc2tyaXB0aW9u": {
+    "title": "Väterchen Frost (2019)",
+    "channel": "WDR",
+    "first_seen": "2026-12-30"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzY2OWE4YjA5LWJhOTYtNGM2Ni05MThmLTVhZDA2YzQxMjVjNl9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg": {
+    "title": "Stille Nacht",
+    "channel": "ARD",
+    "first_seen": "2026-12-30"
   }
 }
