@@ -15363,5 +15363,60 @@
     "title": "Baum fällt",
     "channel": "ARD",
     "first_seen": "2026-12-31"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy84YzY3OTk5My1jZjRlLTRmYzgtYWJkZS04YzI1MWFiYjgwMWQ": {
+    "title": "Musik zum Tanzen – Hits nonstop",
+    "channel": "MDR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy9iNjEyYTJjYS00NWI3LTQyMWItOGE2Ny01M2RmNWNkMjVhZjI": {
+    "title": "Musik zum Tanzen – Hits nonstop",
+    "channel": "MDR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS9wcm9wbGFuXzEwMTI1OTIwMV9nYW56ZVNlbmR1bmc": {
+    "title": "Ohnsorg-Theater: Tratsch im Treppenhaus",
+    "channel": "NDR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDI1NjY1QTA": {
+    "title": "Heißmann + Rassau",
+    "channel": "BR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3N3ci5kZS9hZXgvbzIzNzQ3NDg": {
+    "title": "Comedy Scheune - Prosit Neujahr",
+    "channel": "SWR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS83MjcyMWU4ZS00N2I4LTRjYzAtYjIxMC1kM2YyZDNjOTZkNjQ": {
+    "title": "die nordstory Spezial - Silvester im Hotel Atlantic",
+    "channel": "NDR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzIxZTIxMGE1LTBhNTctNGZiYi04NzM1LWE1NGJkMTQxYzlkNF9nYW56ZVNlbmR1bmc": {
+    "title": "Die Feuerzangenbowle",
+    "channel": "ARD",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy9jYzFiMjNlZi0yMjk2LTQzYjctYjMxYy04NzBiMDM1NDdmN2Q": {
+    "title": "Ludwig van Beethoven",
+    "channel": "MDR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.zdf.de/video/filme/er-ist-wieder-da-movie-100/er-ist-wieder-da-100": {
+    "title": "Er ist wieder da",
+    "channel": "ZDFneo",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAxN1dPMDE0OTkyQTA": {
+    "title": "Der brave Soldat Schwejk",
+    "channel": "BR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.zdf.de/video/filme/this-time-next-year-movie-100/this-time-next-year-100": {
+    "title": "This Time Next Year",
+    "channel": "ZDF",
+    "first_seen": "2027-01-01"
   }
 }
