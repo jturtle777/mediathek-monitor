@@ -15418,5 +15418,105 @@
     "title": "This Time Next Year",
     "channel": "ZDF",
     "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL21kci5kZS9zZW5kdW5nLzI4MjA0MC81NTg3MjAtNDE3Mzc0": {
+    "title": "Das doppelte Lottchen",
+    "channel": "MDR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS9wcm9wbGFuXzE5NjM2NDUwNF9nYW56ZVNlbmR1bmc": {
+    "title": "Von Sylt bis Eiderstedt",
+    "channel": "NDR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNldPMDEzMjQ2QTA": {
+    "title": "Übertragung aus der Peterskirche in Rom",
+    "channel": "BR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy9iYWQyNDhlOS1lY2UzLTRmMDktOGRiYS1iNWJiYzhhNGJiNTE": {
+    "title": "Musik zum Tanzen – Hits nonstop",
+    "channel": "MDR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZmNkYWQwMDMtZWIxMC00MmJhLTgzZWMtNmM5YWFkMDdmZDhi": {
+    "title": "Legendär – Unsere Hits der 90er: Die Countdown Show!",
+    "channel": "WDR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZDI1ZmZmNmQtNGUzZi00OGU0LWFjYjEtM2ZkMWZkNzAwYjMw": {
+    "title": "Legendär – Unsere Hits der 80er: Die Countdown Show!",
+    "channel": "WDR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC8xNTcyMTA5MS0wYjRkLTQ4Y2MtOTBhYS1hZjYwMTM5YjZiMWNfb25saW5lYnJvYWRjYXN0": {
+    "title": "DIE SILVESTER-SCHLAGERBOOOM-PARTYNACHT 2027 – WIR FEIERN WEITER!",
+    "channel": "BR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMDc3NGQ2NTUtNDIyZS00Mjg5LThkYjQtOTgwNzVkMDA5NTgw": {
+    "title": "Legendär – Unsere Hits der 70er: Die Countdown Show!",
+    "channel": "WDR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/NDFkMzMwMzgtZTczMS00ZGZiLWEyNjgtOTEzZTE0ODJhNDMw": {
+    "title": "ARD-Silvesterkonzert 2026 mit dem hr-Sinfonieorchester",
+    "channel": "HR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS85MWYyNDRjNS1jN2Q5LTQ0NzQtYWI4Yy0wY2RhMWNiNDkzYTBfZ2FuemVTZW5kdW5n": {
+    "title": "Unter Druck – Die Eifelpraxis",
+    "channel": "ARD",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9hYjYyZjNmZi1jYWZkLTRlODktYWE4Ni03NDVjOWM3NmU3YWJfZ2FuemVTZW5kdW5nL2F1ZGlvZGVza3JpcHRpb24": {
+    "title": "Verlorener Vater – Die Eifelpraxis",
+    "channel": "ARD",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS80ZjgwYzczMi1iY2JlLTRiN2UtODU1MC0wYTczOTU5ZmYxNjBfZ2FuemVTZW5kdW5n": {
+    "title": "Freiheit zu leben – Die Eifelpraxis",
+    "channel": "ARD",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS8yNWM5Y2M5YS1mNDJlLTRjYmMtYjRkNy0zMGM0N2IzYTlkYjFfZ2FuemVTZW5kdW5n": {
+    "title": "Wann, wenn nicht jetzt – Die Eifelpraxis",
+    "channel": "ARD",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.zdf.de/filme/james-bond-007---leben-und-sterben-lassen-movie-100": {
+    "title": "James Bond 007 - Leben und sterben lassen (Englisch)",
+    "channel": "ZDF",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.zdf.de/filme/james-bond-007---lizenz-zum-toeten-movie-100": {
+    "title": "James Bond 007 - Lizenz zum Töten",
+    "channel": "ZDF",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.zdf.de/filme/james-bond-007---der-hauch-des-todes-movie-100": {
+    "title": "James Bond 007 - Der Hauch des Todes (Englisch)",
+    "channel": "ZDF",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.zdf.de/filme/james-bond-007---sag-niemals-nie-movie-100": {
+    "title": "James Bond 007 - Sag niemals nie",
+    "channel": "ZDF",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/Y3JpZDovL3N3ci5kZS9hZXgvbzIzNzI3MzcvYXVkaW9kZXNrcmlwdGlvbg": {
+    "title": "Weihnachten mit Andy Borg 2026",
+    "channel": "SWR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.ardmediathek.de/video/NDJlZDMwMTUtOGI1Ny00MGJiLWI3NjUtZTVmM2VkODQyMTNiL2F1ZGlvZGVza3JpcHRpb24": {
+    "title": "hr3 Weihnachtssingen 2026 mit Tobi Kämmerer und The BossHoss",
+    "channel": "HR",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.zdf.de/video/serien/das-traumschiff-104/uruguay-104": {
+    "title": "Uruguay (S30/E01)",
+    "channel": "ZDF",
+    "first_seen": "2027-01-01"
   }
 }
